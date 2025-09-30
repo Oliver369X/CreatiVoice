@@ -1,0 +1,6 @@
+modal
+sounddevice
+numpy
+sphn==0.1.12
+aiohttp
+# that's it :)
